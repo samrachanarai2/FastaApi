@@ -17,3 +17,12 @@ def Student():
         "Name": "Samrachana rai ",
         " Age ":"18" ,
            }
+
+@app.get("/products")
+def Products():
+    return{
+        "product_name":"Laptop ",
+        "price": 128338,
+        "brand":"Dell",
+        "Available":True
+    }
